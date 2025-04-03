@@ -217,6 +217,17 @@ Message to be sent to the player.\
 Supports `-e` to not send any message.
 
 **Usage:** `/rg flag region-identifier disable-jump &cYou cannot jump in this region.`\
+## `auto-fly` 🪽
+Auto enable fly for players, supports also by permission, set flying state and messages.
+
+**Input:**\
+Format: `permission,flying,Enabled message,Disable message`
+`permission` Permission required. Supports `null` and `none` for no permission.\
+`flying` Should player enabled flying state too? Start flying without double jump?\
+`Enabled message` Message to be sent when fly is enabled. Supports `-e` for no message.\
+`Disable message` Message to be sent when fly is disabled. Supports `-e` for no message.\
+
+**Usage:** `/rg flag region-identifier auto-fly null,true,&aFly has been enabled!,&cFly has been disabled. Be careful!`
 ## `knockback` 🤾🏻‍♂️
 Controls players' knockback when damaged (and probably by other causes).
 
