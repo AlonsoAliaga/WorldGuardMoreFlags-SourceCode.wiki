@@ -235,7 +235,7 @@ Controls players' knockback when damaged (and probably by other causes).
 `DENY` Removes player knockback.
 
 **Usage:** `/rg flag region-identifier knockback deny`
-## `keep-moving` 🤾🏻‍♂️
+## `keep-moving` 🏃🏻‍➡️🏃🏻
 Performs action if player doesn't move in a second.
 
 **Format:**\
