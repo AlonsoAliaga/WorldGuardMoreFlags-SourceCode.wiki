@@ -143,12 +143,34 @@ Message to be sent to the player.\
 Supports `-e` to not send any message.
 
 **Usage:** `/rg flag region-identifier disable-crafting &cYou cannot craft items in this place.`\
-## `teleport-on-death`
+## `teleport-on-death` ⛑️
+Teleports the player to desired location when the player dies.
 
-**Usage:** `/rg flag region-identifier teleport-on-death `\
+**This flag force player's respawn and teleports it to the desired location.**
+
+**Input:**
+`here` Selects current player location.\
+`world,x,y,z,yaw?,pitch?` Selects target location.
+
+:warning: **Respawn is delayed due to minecraft behavior, teleportation is not instant, it takes some ticks.**
+
+**Usage:** `/rg flag region-identifier teleport-on-death here`
 ## `command-on-death`
+Run commands when player dies.\
+Commands can be executed as console, player, player chat or message to player.
 
-**Usage:** `/rg flag region-identifier command-on-death `\
+`[RESPAWN]` This allows forcing player's respawn.\
+`[CONSOLE]say %username% has sneaked in a region!`\
+`[PLAYER]/me My name is %username% and this is a command!`\
+`[CHAT]Hello, my name is %username% and this is a message!`\
+`[MESSAGE]&cThis message has been send to %username%!`\
+If not specified, it will be sent as message to the player.
+
+:warning: **If [RESPAWN] is present, all commands will be executed after player respawns. (Probably, after some ticks)**
+
+For multiple commands, join them using commas.
+
+**Usage:** `/rg flag region-identifier command-on-death [RESPAWN],[MESSAGE]&6You just died in this region.`\
 ## `disable-enderpearl-throw` 🟢
 Prevents player from throwing enderpearls and sends a message to player.
 
