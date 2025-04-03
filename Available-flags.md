@@ -235,3 +235,22 @@ Controls players' knockback when damaged (and probably by other causes).
 `DENY` Removes player knockback.
 
 **Usage:** `/rg flag region-identifier knockback deny`
+## `keep-moving` 🤾🏻‍♂️
+Performs action if player doesn't move in a second.
+
+**Format:**\
+`DamageValue,WarningSeconds,Message on damage,Warning before damage,Commands joined by commas`
+
+**Command actions:**
+`[DAMAGE]amount` Deals the amount of damage specified.\
+`[CONSOLE]command` Performs command as console.\
+`[PLAYER]command` Performs command as player.\
+`[MESSAGE]message` Sends message to player.
+
+**Input:**\
+`DamageValue` Amount of damage dealt.\
+`WarningSeconds` Amount of seconds before stopping is forbidden.\
+`Message on damage` Message to be sent each second. Supports `-e` for no message.\
+`Warning before damage?` Message to be sent before stopping is forbidden. Supports `-e` for no message.
+
+**Usage:** `/rg flag region-identifier keep-moving 3,&eKeep moving or your will receive damage. Starts in &b{} seconds&e!,[DAMAGE]2,[MESSAGE]&c&lKeep moving or you will receive damage!`
