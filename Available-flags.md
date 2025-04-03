@@ -93,9 +93,16 @@ The list might be modified, some might be removed or new can be added.
 
 **Usage:** `/rg flag region-identifier custom-chat-format `\
 
-## `mob-fire-on-day`
+## `mob-fire-on-day` 🧟
+Prevents certain mobs from burning because of daylight.
 
-**Usage:** `/rg flag region-identifier mob-fire-on-day `\
+**This flag cancel damage, adds fire protection effect and set fire ticks to zero for affected entities.**\
+Only affects entities that burns on daylight. List is on config.yml file.
+
+**Input:**
+`Integer` Amount of ticks to for the fire protection effect. Recommended 40 (2 seconds).
+
+**Usage:** `/rg flag region-identifier mob-fire-on-day 40`
 ## `mob-target`
 
 **Usage:** `/rg flag region-identifier mob-target `\
