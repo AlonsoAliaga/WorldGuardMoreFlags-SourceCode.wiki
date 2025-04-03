@@ -245,7 +245,7 @@ Performs action if player doesn't move in a second.
 `[DAMAGE]amount` Deals the amount of damage specified.\
 `[CONSOLE]command` Performs command as console.\
 `[PLAYER]command` Performs command as player.\
-`[POTION_EFFECT]type;ticks,amplifier` Adds potion effect to player.\
+`[POTION_EFFECT]type;ticks,amplifier` Adds potion effects to player. [Available potion types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)\
 `[MESSAGE]message` Sends message to player.
 
 **Input:**\
