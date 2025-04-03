@@ -17,7 +17,7 @@ If not specified, it will be sent as message to the player.
 
 For multiple commands, join them using commas.
 
-**Usage:** `/rg flag region-identifier command-on-sneak [MESSAGE]&6You sneaked in this region. You will be send to spawn!,[CONSOLE]spawn %username%`\
+**Usage:** `/rg flag region-identifier command-on-sneak [MESSAGE]&6You sneaked in this region. You will be send to spawn!,[CONSOLE]spawn %username%`
 ## `command-on-release-sneak` 🚶🏻‍♂️‍➡️
 Run commands when player stops sneaking.\
 Commands can be executed as console, player, player chat or message to player.
@@ -30,16 +30,22 @@ If not specified, it will be sent as message to the player.
 
 For multiple commands, join them using commas.
 
-**Usage:** `/rg flag region-identifier command-on-release-sneak [MESSAGE]&6You released sneak in this region. You will be send to spawn!,[CONSOLE]spawn %username%`\
+**Usage:** `/rg flag region-identifier command-on-release-sneak [MESSAGE]&6You released sneak in this region. You will be send to spawn!,[CONSOLE]spawn %username%`
 
 ## `teleport-on-sneak` 🧎🏻‍♂️‍➡️
-Teleports the player to desired location when the player sneaks.\
-This is a location flag, you can use `here`
+Teleports the player to desired location when the player sneaks.
+
+**Input:**
+`here` Selects current player location.\
+`world,x,y,z,yaw?,pitch?` Selects target location.
 
 **Usage:** `/rg flag region-identifier teleport-on-sneak here`
 ## `teleport-on-release-sneak` 🚶🏻‍♂️‍➡️
-Teleports the player to desired location when the player stops sneaking.\
-This is a location flag, you can use `here`
+Teleports the player to desired location when the player stops sneaking.
+
+**Input:**
+`here` Selects current player location.\
+`world,x,y,z,yaw?,pitch?` Selects target location.
 
 **Usage:** `/rg flag region-identifier teleport-on-release-sneak here`
 ## `allow-block-place`
