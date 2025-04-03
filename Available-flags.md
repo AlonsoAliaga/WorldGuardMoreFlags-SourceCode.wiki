@@ -89,9 +89,19 @@ This options disables:
 This is the list of upcoming flags to be added in future updates.\
 The list might be modified, some might be removed or new can be added.
 
-## `custom-chat-format`
+## `custom-chat-format` 🪪
+Gives chat a custom format. This might be overriden by other plugins.\
+**AlonsoChat should support this correclty. Report issues in our Discord.**
 
-**Usage:** `/rg flag region-identifier custom-chat-format `\
+**Format:**\
+`&6[EVENT] &e%username%&f: &7%message%`
+
+**Input:**\
+Input must contain these two placeholders.\
+`%username%` Replaced by player name.\
+`%message%` Replaced by player message.
+
+**Usage:** `/rg flag region-identifier custom-chat-format &6[EVENT] &e%username%&f: &7%message%`\
 
 ## `mob-fire-on-day` 🧟
 Prevents certain mobs from burning because of daylight.
@@ -155,7 +165,7 @@ Teleports the player to desired location when the player dies.
 :warning: **Respawn is delayed due to minecraft behavior, teleportation is not instant, it takes some ticks.**
 
 **Usage:** `/rg flag region-identifier teleport-on-death here`
-## `command-on-death`
+## `command-on-death` ✝️
 Run commands when player dies.\
 Commands can be executed as console, player, player chat or message to player.
 
