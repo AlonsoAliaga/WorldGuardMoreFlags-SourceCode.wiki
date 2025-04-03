@@ -54,14 +54,28 @@ This is a location flag, you can use `here`
 ## `deny-block-break`
 
 **Usage:** `/rg flag region-identifier deny-block-break `\
-## `disable-chat`
+## `disable-chat` ✉️
+Disables player from sending messages.
 
-**Usage:** `/rg flag region-identifier disable-chat `\
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
 
-## `villager-trade`
-Disables trade with villagers.\
-This options disables 
-**Usage:** `/rg flag region-identifier villager-trade `\
+**Usage:** `/rg flag region-identifier disable-chat &cYou cannot send messages here.`\
+
+## `villager-trade` 💎
+Disables trade with villagers and sends a message to player.
+
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
+
+This options disables:
+- Right clicking villagers
+- Opening merchant inventories (Cancels opening)
+- Clicking merchant inventories (Closes inventory)
+
+**Usage:** `/rg flag region-identifier villager-trade &cYou are not allowed to trade with villagers here.`
 
 # Upcoming flags in future updates!
 :warning: **THESE FLAGS ARE NOT AVAILABLE YET.**\
@@ -76,51 +90,88 @@ The list might be modified, some might be removed or new can be added.
 ## `mob-fire-on-day`
 
 **Usage:** `/rg flag region-identifier mob-fire-on-day `\
-## `disable-fall-damage`
-
-**Usage:** `/rg flag region-identifier disable-fall-damage `\
 ## `mob-target`
 
 **Usage:** `/rg flag region-identifier mob-target `\
 ## `mob-target-until-attacked`
 
 **Usage:** `/rg flag region-identifier mob-target-until-attacked `\
-## `disable-fishing`
+## `disable-fishing` 🎣
+Prevents player from fishing and sends a message to player.
 
-**Usage:** `/rg flag region-identifier disable-fishing `\
-## `disable-bow`
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-bow `\
-## `disable-crafting`
+**Usage:** `/rg flag region-identifier disable-fishing &cYou cannot fish here.`\
+## `disable-bow` 🏹
+Prevents player from shooting arrows using bows and sends a message to player.
 
-**Usage:** `/rg flag region-identifier disable-crafting `\
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
+
+**Usage:** `/rg flag region-identifier disable-bow &cYou cannot use bows here.`\
+## `disable-crafting` ⚒️
+Prevents player from crafting items and sends a message to player.
+
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
+
+**Usage:** `/rg flag region-identifier disable-crafting &cYou cannot craft items in this place.`\
 ## `teleport-on-death`
 
 **Usage:** `/rg flag region-identifier teleport-on-death `\
 ## `command-on-death`
 
 **Usage:** `/rg flag region-identifier command-on-death `\
-## `disable-enderpearl-throw`
+## `disable-enderpearl-throw` 🟢
+Prevents player from throwing enderpearls and sends a message to player.
 
-**Usage:** `/rg flag region-identifier disable-enderpearl-throw `\
-## `disable-enderpearl-teleport-from`
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-enderpearl-teleport-from `\
-## `disable-enderpearl-teleport-to`
+**Usage:** `/rg flag region-identifier disable-enderpearl-throw &cYou cannot throw ender pearls here.`
+## `disable-enderpearl-teleport-from` 🟢
+Prevents player from teleporting using ender pearls from current region and sends a message to player.
 
-**Usage:** `/rg flag region-identifier disable-enderpearl-teleport-to `\
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
+
+**Usage:** `/rg flag region-identifier disable-enderpearl-teleport-from &cYou cannot quit this region using ender pearls.`
+## `disable-enderpearl-teleport-to` 🟢
+Prevents player from teleporting using ender pearls to current region and sends a message to player.
+
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
+
+**Usage:** `/rg flag region-identifier disable-enderpearl-teleport-to &cYou cannot enter this region using ender pearls.`
 ## `clear-chat-on-entry`
 
 **Usage:** `/rg flag region-identifier clear-chat-on-entry `\
-## `disable-potion-consume`
+## `disable-consume`
 
 **Usage:** `/rg flag region-identifier disable-potion-consume `\
-## `disable-sprint`
+## `disable-sprint` 🏃🏻‍➡️
+Prevents player from sprinting and sends a message to player.
 
-**Usage:** `/rg flag region-identifier disable-sprint `\
-## `disable-jump`
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-jump `\
+**Usage:** `/rg flag region-identifier disable-sprint &cYou cannot sprint here.`\
+## `disable-jump` 🤸🏻 (Paper only)
+Prevents player from jumping and sends a message to player.
+
+**Input:**\
+Message to be sent to the player.\
+Supports `-e` to not send any message.
+
+**Usage:** `/rg flag region-identifier disable-jump &cYou cannot jump in this region.`\
 ## `knockback` 🤾🏻‍♂️
 Controls players' knockback when damaged (and probably by other causes).
 
