@@ -84,7 +84,7 @@ This options disables:
 **Usage:** `/rg flag region-identifier villager-trade &cYou are not allowed to trade with villagers here.`
 
 # Upcoming flags in future updates!
-:warning: **THESE FLAGS ARE NOT AVAILABLE YET.**\
+:warning: **THESE FLAGS ARE NOT AVAILABLE YET.**
 
 This is the list of upcoming flags to be added in future updates.\
 The list might be modified, some might be removed or new can be added.
