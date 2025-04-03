@@ -121,10 +121,10 @@ The list might be modified, some might be removed or new can be added.
 ## `disable-jump`
 
 **Usage:** `/rg flag region-identifier disable-jump `\
-## `knockback`
+## `knockback` 🤾🏻‍♂️
 Controls players' knockback when damaged (and probably by other causes).
 
 `ALLOW` Knockback works as intended.\
 `DENY` Removes player knockback.
 
-**Usage:** `/rg flag region-identifier knockback deny`\
+**Usage:** `/rg flag region-identifier knockback deny`
