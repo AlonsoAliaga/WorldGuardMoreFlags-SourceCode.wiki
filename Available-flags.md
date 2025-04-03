@@ -103,12 +103,22 @@ Only affects entities that burns on daylight. List is on config.yml file.
 `Integer` Amount of ticks to for the fire protection effect. Recommended 40 (2 seconds).
 
 **Usage:** `/rg flag region-identifier mob-fire-on-day 40`
-## `mob-target`
+## `mob-target` 🎯
+Prevents mobs from targeting entities including players.
 
-**Usage:** `/rg flag region-identifier mob-target `\
-## `mob-target-until-attacked`
+**Input**
+`ALLOW` Entity behaves normally.
+`DENY` Entities cannot target entities.
 
-**Usage:** `/rg flag region-identifier mob-target-until-attacked `\
+**Usage:** `/rg flag region-identifier mob-target deny`
+## `mob-target-until-attacked` 🎯
+Prevents mobs from targeting entities including players unless player has damaged the entity first.
+
+**Input**
+`ALLOW` Entity behaves normally.
+`DENY` Entities cannot target entities.
+
+**Usage:** `/rg flag region-identifier mob-target-until-attacked deny`
 ## `disable-fishing` 🎣
 Prevents player from fishing and sends a message to player.
 
