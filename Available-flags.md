@@ -231,7 +231,7 @@ Supports `-e` to not send any message.
 Auto enable fly for players, supports also by permission, set flying state and messages.
 
 **Input:**\
-Format: `permission,flying,Enabled message,Disable message`
+Format: `permission,flying,Enabled message,Disable message`\
 `permission` Permission required. Supports `null` and `none` for no permission.\
 `flying` Should player enabled flying state too? Start flying without double jump?\
 `Enabled message` Message to be sent when fly is enabled. Supports `-e` for no message.\
