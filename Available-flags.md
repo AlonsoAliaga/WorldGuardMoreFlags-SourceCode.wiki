@@ -49,11 +49,14 @@ Teleports the player to desired location when the player stops sneaking.
 
 **Usage:** `/rg flag region-identifier teleport-on-release-sneak here`
 ## `allow-block-place`
-Allows players place only specified materials.
+Allows players place only specified materials or receive a message.
 
 **⚠️ This is overriden by `deny-block-place` flag**
 
+**Format:**\
+`material,material2,material3=ErrorMessage`
 
+**To add more than one condition use semicolons `;`!**
 
 **Usage:** `/rg flag region-identifier allow-block-place `\
 ## `deny-block-place`
