@@ -67,8 +67,7 @@ Disables player from sending messages.
 Message to be sent to the player.\
 Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-chat &cYou cannot send messages here.`\
-
+**Usage:** `/rg flag region-identifier disable-chat &cYou cannot send messages here.`
 ## `villager-trade` 💎
 Disables trade with villagers and sends a message to player.
 
@@ -101,8 +100,7 @@ Input must contain these two placeholders.\
 `%username%` Replaced by player name.\
 `%message%` Replaced by player message.
 
-**Usage:** `/rg flag region-identifier custom-chat-format &6[EVENT] &e%username%&f: &7%message%`\
-
+**Usage:** `/rg flag region-identifier custom-chat-format &6[EVENT] &e%username%&f: &7%message%`
 ## `mob-fire-on-day` 🧟
 Prevents certain mobs from burning because of daylight.
 
@@ -136,7 +134,7 @@ Prevents player from fishing and sends a message to player.
 Message to be sent to the player.\
 Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-fishing &cYou cannot fish here.`\
+**Usage:** `/rg flag region-identifier disable-fishing &cYou cannot fish here.`
 ## `disable-bow` 🏹
 Prevents player from shooting arrows using bows and sends a message to player.
 
@@ -144,7 +142,7 @@ Prevents player from shooting arrows using bows and sends a message to player.
 Message to be sent to the player.\
 Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-bow &cYou cannot use bows here.`\
+**Usage:** `/rg flag region-identifier disable-bow &cYou cannot use bows here.`
 ## `disable-crafting` ⚒️
 Prevents player from crafting items and sends a message to player.
 
@@ -152,7 +150,7 @@ Prevents player from crafting items and sends a message to player.
 Message to be sent to the player.\
 Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-crafting &cYou cannot craft items in this place.`\
+**Usage:** `/rg flag region-identifier disable-crafting &cYou cannot craft items in this place.`
 ## `teleport-on-death` ⛑️
 Teleports the player to desired location when the player dies.
 
@@ -180,7 +178,7 @@ If not specified, it will be sent as message to the player.
 
 For multiple commands, join them using commas.
 
-**Usage:** `/rg flag region-identifier command-on-death [RESPAWN],[MESSAGE]&6You just died in this region.`\
+**Usage:** `/rg flag region-identifier command-on-death [RESPAWN],[MESSAGE]&6You just died in this region.`
 ## `disable-enderpearl-throw` 🟢
 Prevents player from throwing enderpearls and sends a message to player.
 
@@ -205,9 +203,16 @@ Message to be sent to the player.\
 Supports `-e` to not send any message.
 
 **Usage:** `/rg flag region-identifier disable-enderpearl-teleport-to &cYou cannot enter this region using ender pearls.`
-## `clear-chat-on-entry`
+## `clear-chat-on-entry` 📄
+Clears player chat when entering a region.
 
-**Usage:** `/rg flag region-identifier clear-chat-on-entry `\
+⚠️ This will generate specified amount of lines with random colors (empty content)\
+to prevent some mods to group them like `Empty line [x25]`
+
+**Input:**\
+Amount of lines to be sent to the player.
+
+**Usage:** `/rg flag region-identifier clear-chat-on-entry 25`
 ## `disable-consume`
 
 **Usage:** `/rg flag region-identifier disable-potion-consume `\
@@ -218,7 +223,7 @@ Prevents player from sprinting and sends a message to player.
 Message to be sent to the player.\
 Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-sprint &cYou cannot sprint here.`\
+**Usage:** `/rg flag region-identifier disable-sprint &cYou cannot sprint here.`
 ## `disable-jump` 🤸🏻 (Paper only)
 Prevents player from jumping and sends a message to player.
 
@@ -226,7 +231,7 @@ Prevents player from jumping and sends a message to player.
 Message to be sent to the player.\
 Supports `-e` to not send any message.
 
-**Usage:** `/rg flag region-identifier disable-jump &cYou cannot jump in this region.`\
+**Usage:** `/rg flag region-identifier disable-jump &cYou cannot jump in this region.`
 ## `auto-fly` 🪽
 Auto enable fly for players, supports also by permission, set flying state and messages.
 
