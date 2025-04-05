@@ -48,26 +48,66 @@ Teleports the player to desired location when the player stops sneaking.
 `world,x,y,z,yaw?,pitch?` Selects target location.
 
 **Usage:** `/rg flag region-identifier teleport-on-release-sneak here`
-## `allow-block-place`
-Allows players place only specified materials or receive a message.
+## `allow-block-place` 🔲
+Allows players place only specified materials or receive a message.\
+You can add many conditions, however only the first message of all conditions\
+will be sent to the player if match is not found.
 
-**⚠️ This is overriden by `deny-block-place` flag**
+**⚠️ This is overriden by `deny-block-place` flag if present.**
 
 **Format:**\
 `material,material2,material3=ErrorMessage`
 
+**Allowed conditions:**\
+`MATERIAL` The material itself.\
+`startsWith:word` Check if material starts with the specified word.\
+`endsWith:word` Check if material ends with the specified word.
+
+**Usage:** `/rg flag region-identifier allow-block-place OBSIDIAN,endsWith:WOOL=&cYou cannot place this block here.`
+## `deny-block-place` 🔲
+Prevents players from breaking specified materials and receive a message.
+
+**Format:**\
+`material,material2,material3=ErrorMessage`
+
+**Allowed conditions:**\
+`MATERIAL` The material itself.\
+`startsWith:word` Check if material starts with the specified word.\
+`endsWith:word` Check if material ends with the specified word.
+
 **To add more than one condition use semicolons `;`!**
 
-**Usage:** `/rg flag region-identifier allow-block-place `\
-## `deny-block-place`
+**Usage:** `/rg flag region-identifier deny-block-place OBSIDIAN,endsWith:WOOL=&cYou cannot break obsidian or wool here.`\
+## `allow-block-break` 🔳
+Allows players place only specified materials or receive a message.\
+You can add many conditions, however only the first message of all conditions\
+will be sent to the player if match is not found.
 
-**Usage:** `/rg flag region-identifier deny-block-place `\
-## `allow-block-break`
+**⚠️ This is overriden by `deny-block-break` flag if present.**
 
-**Usage:** `/rg flag region-identifier allow-block-break `\
-## `deny-block-break`
+**Format:**\
+`material,material2,material3=ErrorMessage`
 
-**Usage:** `/rg flag region-identifier deny-block-break `\
+**Allowed conditions:**\
+`MATERIAL` The material itself.\
+`startsWith:word` Check if material starts with the specified word.\
+`endsWith:word` Check if material ends with the specified word.
+
+**Usage:** `/rg flag region-identifier allow-block-break OBSIDIAN,endsWith:WOOL=&cYou cannot break this block here.`
+## `deny-block-break` 🔳
+Prevents players from breaking specified materials and receive a message.
+
+**Format:**\
+`material,material2,material3=ErrorMessage`
+
+**Allowed conditions:**\
+`MATERIAL` The material itself.\
+`startsWith:word` Check if material starts with the specified word.\
+`endsWith:word` Check if material ends with the specified word.
+
+**To add more than one condition use semicolons `;`!**
+
+**Usage:** `/rg flag region-identifier deny-block-break OBSIDIAN,endsWith:WOOL=&cYou cannot break obsidian or wool here.`\
 ## `disable-chat` ✉️
 Disables player from sending messages.
 
