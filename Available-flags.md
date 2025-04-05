@@ -49,6 +49,11 @@ Teleports the player to desired location when the player stops sneaking.
 
 **Usage:** `/rg flag region-identifier teleport-on-release-sneak here`
 ## `allow-block-place`
+Allows players place only specified materials.
+
+**⚠️ This is overriden by `deny-block-place` flag**
+
+
 
 **Usage:** `/rg flag region-identifier allow-block-place `\
 ## `deny-block-place`
@@ -206,8 +211,8 @@ Supports `-e` to not send any message.
 ## `clear-chat-on-entry` 📄
 Clears player chat when entering a region.
 
-⚠️ This will generate specified amount of lines with random colors (empty content)\
-to prevent some mods to group them like `Empty line [x25]`
+**⚠️ This will generate specified amount of lines with random colors (empty content)\
+to prevent some mods to group them like** `Empty line [x25]`
 
 **Input:**\
 Amount of lines to be sent to the player.
